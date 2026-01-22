@@ -1,0 +1,4 @@
+2026-01-22 18:46:30 | EVENTO | Sistema iniciado
+2026-01-22 18:46:30 | Autor=Erick | Nota=Esta es mi primera nota con POO y archivos.
+2026-01-22 18:46:30 | Autor=Erick | Nota=Probando constructor (__init__) y destructor (__del__).
+2026-01-22 18:46:30 | EVENTO | Notas guardadas correctamente
